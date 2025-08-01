@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<jardesc>
+    <jar path="F:/DW/DW/deploy/dw.jar"/>
+    <options buildIfNeeded="true" compress="true" descriptionLocation="/DW/deploy.jardesc" exportErrors="true" exportWarnings="true" includeDirectoryEntries="false" overwrite="true" saveDescription="true" storeRefactorings="false" useSourceFolders="false"/>
+    <storedRefactorings deprecationInfo="true" structuralOnly="false"/>
+    <selectedProjects/>
+    <manifest generateManifest="true" mainClassHandleIdentifier="=DW/src&lt;dw.ui{Application.java[Application" manifestLocation="" manifestVersion="1.0" reuseManifest="false" saveManifest="false" usesManifest="true">
+        <sealing sealJar="false">
+            <packagesToSeal>
+                <package handleIdentifier="=DW/src&lt;dw.ui"/>
+            </packagesToSeal>
+            <packagesToUnSeal>
+                <package handleIdentifier="=DW/src&lt;dw.dao"/>
+                <package handleIdentifier="=DW/src&lt;dw.ui"/>
+                <package handleIdentifier="=DW/src&lt;dw.util"/>
+            </packagesToUnSeal>
+        </sealing>
+    </manifest>
+    <selectedElements exportClassFiles="false" exportJavaFiles="false" exportOutputFolder="true">
+        <javaElement handleIdentifier="=DW/src"/>
+    </selectedElements>
+</jardesc>

@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<classpath>
+	<classpathentry excluding="**/.svn/" kind="src" path="src"/>
+	<classpathentry kind="lib" path="deploy/jars/ant-antlr-1.6.5.jar"/>
+	<classpathentry kind="lib" path="deploy/jars/antlr-2.7.6.jar"/>
+	<classpathentry kind="lib" path="deploy/jars/asm.jar"/>
+	<classpathentry kind="lib" path="deploy/jars/asm-attrs.jar"/>
+	<classpathentry kind="lib" path="deploy/jars/c3p0-0.9.1.jar"/>
+	<classpathentry kind="lib" path="deploy/jars/cglib-2.1.3.jar"/>
+	<classpathentry kind="lib" path="deploy/jars/commons-collections-2.1.1.jar"/>
+	<classpathentry kind="lib" path="deploy/jars/commons-logging-1.0.4.jar"/>
+	<classpathentry kind="lib" path="deploy/jars/concurrent-1.3.2.jar"/>
+	<classpathentry kind="lib" path="deploy/jars/dom4j-1.6.1.jar"/>
+	<classpathentry kind="lib" path="deploy/jars/ehcache-1.2.3.jar"/>
+	<classpathentry kind="lib" path="deploy/jars/ejb3-persistence.jar"/>
+	<classpathentry kind="lib" path="deploy/jars/fonts.jar"/>
+	<classpathentry kind="lib" path="deploy/jars/hibernate3.jar"/>
+	<classpathentry kind="lib" path="deploy/jars/hibernate-annotations.jar"/>
+	<classpathentry kind="lib" path="deploy/jars/hibernate-commons-annotations.jar"/>
+	<classpathentry kind="lib" path="deploy/jars/hibernate-entitymanager.jar"/>
+	<classpathentry kind="lib" path="deploy/jars/hibernate-validator.jar"/>
+	<classpathentry kind="lib" path="deploy/jars/itext-1.3.1.jar"/>
+	<classpathentry kind="lib" path="deploy/jars/jasperreports-2.0.0.jar"/>
+	<classpathentry kind="lib" path="deploy/jars/javassist.jar"/>
+	<classpathentry kind="lib" path="deploy/jars/jaybird-full-2.1.2.jar"/>
+	<classpathentry kind="lib" path="deploy/jars/jboss-archive-browsing.jar"/>
+	<classpathentry kind="lib" path="deploy/jars/jta.jar"/>
+	<classpathentry kind="lib" path="deploy/jars/log4j-1.2.11.jar"/>
+	<classpathentry kind="lib" path="deploy/jars/log4j-1.2.14.jar"/>
+	<classpathentry kind="lib" path="deploy/jars/mysql-connector-java-5.0.8-bin.jar"/>
+	<classpathentry kind="lib" path="deploy/jars/ojdbc14.jar"/>
+	<classpathentry kind="lib" path="deploy/jars/orai18n.jar"/>
+	<classpathentry kind="con" path="org.eclipse.jdt.launching.JRE_CONTAINER"/>
+	<classpathentry kind="output" path="bin"/>
+</classpath>

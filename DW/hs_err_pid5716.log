@@ -1,0 +1,237 @@
+#
+# A fatal error has been detected by the Java Runtime Environment:
+#
+#  EXCEPTION_ACCESS_VIOLATION (0xc0000005) at pc=0x6d0b6b30, pid=5716, tid=6224
+#
+# JRE version: 6.0_24-b07
+# Java VM: Java HotSpot(TM) Client VM (19.1-b02 mixed mode, sharing windows-x86 )
+# Problematic frame:
+# C  [awt.dll+0xb6b30]
+#
+# If you would like to submit a bug report, please visit:
+#   http://java.sun.com/webapps/bugreport/crash.jsp
+# The crash happened outside the Java Virtual Machine in native code.
+# See problematic frame for where to report the bug.
+#
+
+---------------  T H R E A D  ---------------
+
+Current thread (0x04c59400):  JavaThread "AWT-Windows" daemon [_thread_in_native, id=6224, stack(0x05060000,0x050b0000)]
+
+siginfo: ExceptionCode=0xc0000005, reading address 0x00000000
+
+Registers:
+EAX=0x050af8c8, EBX=0x05e3a980, ECX=0x000000e8, EDX=0x000000c0
+ESP=0x050af8b0, EBP=0x76961450, ESI=0x00000000, EDI=0x000000c0
+EIP=0x6d0b6b30, EFLAGS=0x00010216
+
+Register to memory mapping:
+
+EAX=0x050af8c8
+0x050af8c8 is pointing into the stack for thread: 0x04c59400
+"AWT-Windows" daemon prio=6 tid=0x04c59400 nid=0x1850 runnable [0x050af000]
+   java.lang.Thread.State: RUNNABLE
+
+EBX=0x05e3a980
+0x05e3a980 is pointing to unknown location
+
+ECX=0x000000e8
+0x000000e8 is pointing to unknown location
+
+EDX=0x000000c0
+0x000000c0 is pointing to unknown location
+
+ESP=0x050af8b0
+0x050af8b0 is pointing into the stack for thread: 0x04c59400
+"AWT-Windows" daemon prio=6 tid=0x04c59400 nid=0x1850 runnable [0x050af000]
+   java.lang.Thread.State: RUNNABLE
+
+EBP=0x76961450
+0x76961450 is pointing to unknown location
+
+ESI=0x00000000
+0x00000000 is pointing to unknown location
+
+EDI=0x000000c0
+0x000000c0 is pointing to unknown location
+
+
+Top of Stack: (sp=0x050af8b0)
+0x050af8b0:   050af8c8 00001000 00000000 04c76448
+0x050af8c0:   00000001 050af8b8 050af8bc 6d0ae4fd
+0x050af8d0:   00000000 00000000 04c76448 6d0ae5ca
+0x050af8e0:   00000000 04c76448 00000001 6d0ae6ce
+0x050af8f0:   04c76448 6d063812 0257f390 00000000
+0x050af900:   6d0b0630 00000001 6d102f58 6d102940
+0x050af910:   0257f390 6d0b1a32 6d102f50 6d0b1c19
+0x050af920:   6d09a4b3 00000000 00001850 00000000 
+
+Instructions: (pc=0x6d0b6b30)
+0x6d0b6b20:   05 00 20 00 00 50 c1 e2 05 8d 44 24 14 50 8b fa
+0x6d0b6b30:   8b 16 57 c1 e1 05 51 56 ff 52 2c 85 c0 0f 8c 93 
+
+
+Stack: [0x05060000,0x050b0000],  sp=0x050af8b0,  free space=318k
+Native frames: (J=compiled Java code, j=interpreted, Vv=VM code, C=native code)
+C  [awt.dll+0xb6b30]
+
+Java frames: (J=compiled Java code, j=interpreted, Vv=VM code)
+j  sun.awt.windows.WToolkit.eventLoop()V+0
+j  sun.awt.windows.WToolkit.run()V+52
+j  java.lang.Thread.run()V+11
+v  ~StubRoutines::call_stub
+
+---------------  P R O C E S S  ---------------
+
+Java Threads: ( => current thread )
+  0x04c8a400 JavaThread "Thread-1" daemon [_thread_in_native, id=6916, stack(0x05540000,0x05590000)]
+  0x05fac800 JavaThread "TimerQueue" daemon [_thread_blocked, id=6648, stack(0x05700000,0x05750000)]
+  0x0240a000 JavaThread "DestroyJavaVM" [_thread_blocked, id=5720, stack(0x00390000,0x003e0000)]
+  0x05e3a400 JavaThread "AWT-EventQueue-0" [_thread_blocked, id=6380, stack(0x07560000,0x075b0000)]
+=>0x04c59400 JavaThread "AWT-Windows" daemon [_thread_in_native, id=6224, stack(0x05060000,0x050b0000)]
+  0x04c58c00 JavaThread "AWT-Shutdown" [_thread_blocked, id=4944, stack(0x04fd0000,0x05020000)]
+  0x04c56400 JavaThread "Java2D Disposer" daemon [_thread_blocked, id=6312, stack(0x04df0000,0x04e40000)]
+  0x02593000 JavaThread "Low Memory Detector" daemon [_thread_blocked, id=6164, stack(0x049d0000,0x04a20000)]
+  0x0258ec00 JavaThread "CompilerThread0" daemon [_thread_blocked, id=3600, stack(0x04940000,0x04990000)]
+  0x0258dc00 JavaThread "Attach Listener" daemon [_thread_blocked, id=4736, stack(0x048b0000,0x04900000)]
+  0x0258ac00 JavaThread "Signal Dispatcher" daemon [_thread_blocked, id=4360, stack(0x04820000,0x04870000)]
+  0x0257d400 JavaThread "Finalizer" daemon [_thread_blocked, id=5724, stack(0x04790000,0x047e0000)]
+  0x0257c000 JavaThread "Reference Handler" daemon [_thread_blocked, id=6892, stack(0x04700000,0x04750000)]
+
+Other Threads:
+  0x02540400 VMThread [stack: 0x023b0000,0x02400000] [id=2940]
+  0x025be800 WatcherThread [stack: 0x04a60000,0x04ab0000] [id=6276]
+
+VM state:not at safepoint (normal execution)
+
+VM Mutex/Monitor currently owned by a thread: None
+
+Heap
+ def new generation   total 4928K, used 510K [0x24560000, 0x24ab0000, 0x29ab0000)
+  eden space 4416K,   6% used [0x24560000, 0x245a9170, 0x249b0000)
+  from space 512K,  42% used [0x24a30000, 0x24a66a48, 0x24ab0000)
+  to   space 512K,   0% used [0x249b0000, 0x249b0000, 0x24a30000)
+ tenured generation   total 10944K, used 10730K [0x29ab0000, 0x2a560000, 0x34560000)
+   the space 10944K,  98% used [0x29ab0000, 0x2a52a858, 0x2a52aa00, 0x2a560000)
+ compacting perm gen  total 12288K, used 11955K [0x34560000, 0x35160000, 0x38560000)
+   the space 12288K,  97% used [0x34560000, 0x3510cf40, 0x3510d000, 0x35160000)
+    ro space 10240K,  51% used [0x38560000, 0x38a8cf58, 0x38a8d000, 0x38f60000)
+    rw space 12288K,  54% used [0x38f60000, 0x395f8f50, 0x395f9000, 0x39b60000)
+
+Dynamic libraries:
+0x00400000 - 0x00424000 	C:\Program Files (x86)\Java\jre6\bin\javaw.exe
+0x778e0000 - 0x77a60000 	C:\Windows\SysWOW64\ntdll.dll
+0x76950000 - 0x76a60000 	C:\Windows\syswow64\kernel32.dll
+0x75880000 - 0x758c6000 	C:\Windows\syswow64\KERNELBASE.dll
+0x64d00000 - 0x64d31000 	C:\Program Files\Alwil Software\Avast5\snxhk.dll
+0x75970000 - 0x75a10000 	C:\Windows\syswow64\ADVAPI32.dll
+0x76b00000 - 0x76bac000 	C:\Windows\syswow64\msvcrt.dll
+0x75a50000 - 0x75a69000 	C:\Windows\SysWOW64\sechost.dll
+0x75ba0000 - 0x75c90000 	C:\Windows\syswow64\RPCRT4.dll
+0x74fd0000 - 0x75030000 	C:\Windows\syswow64\SspiCli.dll
+0x74fc0000 - 0x74fcc000 	C:\Windows\syswow64\CRYPTBASE.dll
+0x75200000 - 0x75300000 	C:\Windows\syswow64\USER32.dll
+0x76bb0000 - 0x76c40000 	C:\Windows\syswow64\GDI32.dll
+0x75a70000 - 0x75a7a000 	C:\Windows\syswow64\LPK.dll
+0x758d0000 - 0x7596d000 	C:\Windows\syswow64\USP10.dll
+0x75790000 - 0x757f0000 	C:\Windows\system32\IMM32.DLL
+0x75390000 - 0x7545c000 	C:\Windows\syswow64\MSCTF.dll
+0x7c340000 - 0x7c396000 	C:\Program Files (x86)\Java\jre6\bin\msvcr71.dll
+0x6d7f0000 - 0x6da96000 	C:\Program Files (x86)\Java\jre6\bin\client\jvm.dll
+0x72ce0000 - 0x72d12000 	C:\Windows\system32\WINMM.dll
+0x70e50000 - 0x70e9c000 	C:\Windows\system32\apphelp.dll
+0x6d7a0000 - 0x6d7ac000 	C:\Program Files (x86)\Java\jre6\bin\verify.dll
+0x6d320000 - 0x6d33f000 	C:\Program Files (x86)\Java\jre6\bin\java.dll
+0x6d280000 - 0x6d288000 	C:\Program Files (x86)\Java\jre6\bin\hpi.dll
+0x75780000 - 0x75785000 	C:\Windows\syswow64\PSAPI.DLL
+0x6d7e0000 - 0x6d7ef000 	C:\Program Files (x86)\Java\jre6\bin\zip.dll
+0x6d000000 - 0x6d14a000 	C:\Program Files (x86)\Java\jre6\bin\awt.dll
+0x71900000 - 0x71951000 	C:\Windows\system32\WINSPOOL.DRV
+0x75620000 - 0x7577c000 	C:\Windows\syswow64\ole32.dll
+0x74cf0000 - 0x74e8e000 	C:\Windows\WinSxS\x86_microsoft.windows.common-controls_6595b64144ccf1df_6.0.7601.17514_none_41e6975e2bd6f2b2\COMCTL32.dll
+0x768e0000 - 0x76937000 	C:\Windows\syswow64\SHLWAPI.dll
+0x718e0000 - 0x718f3000 	C:\Windows\system32\DWMAPI.DLL
+0x737b0000 - 0x73830000 	C:\Windows\system32\uxtheme.dll
+0x10000000 - 0x100d8000 	C:\Program Files (x86)\Stardock\ObjectDockFree\DockShellHook.dll
+0x050b0000 - 0x0512c000 	C:\Program Files (x86)\DigitalPersona\Bin\DpoFeedb.dll
+0x757f0000 - 0x7587f000 	C:\Windows\syswow64\OLEAUT32.dll
+0x72f20000 - 0x72f37000 	C:\Windows\system32\USERENV.dll
+0x72f90000 - 0x72f9b000 	C:\Windows\system32\profapi.dll
+0x05240000 - 0x0529b000 	C:\Program Files (x86)\DigitalPersona\Bin\DpoSet.dll
+0x75c90000 - 0x768da000 	C:\Windows\syswow64\shell32.dll
+0x6d230000 - 0x6d27f000 	C:\Program Files (x86)\Java\jre6\bin\fontmanager.dll
+0x60830000 - 0x609f3000 	C:\Windows\system32\d3d9.dll
+0x733d0000 - 0x733d9000 	C:\Windows\system32\VERSION.dll
+0x00900000 - 0x00906000 	C:\Windows\system32\d3d8thk.dll
+0x5fdc0000 - 0x600bd000 	C:\Windows\system32\atiumdag.dll
+0x5fae0000 - 0x5fdb4000 	C:\Windows\system32\atiumdva.dll
+0x6d600000 - 0x6d613000 	C:\Program Files (x86)\Java\jre6\bin\net.dll
+0x76ac0000 - 0x76af5000 	C:\Windows\syswow64\WS2_32.dll
+0x778b0000 - 0x778b6000 	C:\Windows\syswow64\NSI.dll
+0x73080000 - 0x730bc000 	C:\Windows\system32\mswsock.dll
+0x72bb0000 - 0x72bb6000 	C:\Windows\System32\wship6.dll
+0x6d620000 - 0x6d629000 	C:\Program Files (x86)\Java\jre6\bin\nio.dll
+0x75300000 - 0x75383000 	C:\Windows\syswow64\CLBCatQ.DLL
+0x72fc0000 - 0x72fc5000 	C:\Windows\System32\wshtcpip.dll
+0x730c0000 - 0x730e7000 	C:\Program Files (x86)\Common Files\Microsoft Shared\Windows Live\WLIDNSP.DLL
+0x73030000 - 0x73074000 	C:\Windows\system32\DNSAPI.dll
+0x74ee0000 - 0x74efc000 	C:\Windows\system32\IPHLPAPI.DLL
+0x74ed0000 - 0x74ed7000 	C:\Windows\system32\WINNSI.DLL
+0x72fd0000 - 0x72fd6000 	C:\Windows\system32\rasadhlp.dll
+0x72fe0000 - 0x73018000 	C:\Windows\System32\fwpuclnt.dll
+0x73130000 - 0x73140000 	C:\Windows\system32\NLAapi.dll
+0x73120000 - 0x73130000 	C:\Windows\system32\napinsp.dll
+0x73100000 - 0x73112000 	C:\Windows\system32\pnrpnsp.dll
+0x730f0000 - 0x730fd000 	C:\Windows\system32\wshbth.dll
+0x73020000 - 0x73028000 	C:\Windows\System32\winrnr.dll
+0x75030000 - 0x751cd000 	C:\Windows\syswow64\SETUPAPI.dll
+0x76f70000 - 0x76f97000 	C:\Windows\syswow64\CFGMGR32.dll
+0x76d50000 - 0x76d62000 	C:\Windows\syswow64\DEVOBJ.dll
+0x70ea0000 - 0x70f95000 	C:\Windows\system32\propsys.dll
+0x74ea0000 - 0x74ec1000 	C:\Windows\system32\ntmarta.dll
+0x76e90000 - 0x76ed5000 	C:\Windows\syswow64\WLDAP32.dll
+0x635e0000 - 0x63778000 	C:\Windows\system32\NetworkExplorer.dll
+0x71090000 - 0x710be000 	C:\Windows\System32\shdocvw.dll
+0x718d0000 - 0x718da000 	C:\Windows\system32\slc.dll
+0x72db0000 - 0x72dc2000 	C:\Windows\system32\MPR.dll
+0x6e2f0000 - 0x6e2f8000 	C:\Windows\System32\drprov.dll
+0x73190000 - 0x731b9000 	C:\Windows\System32\WINSTA.dll
+0x6e2d0000 - 0x6e2e4000 	C:\Windows\System32\ntlanman.dll
+0x6e2b0000 - 0x6e2c7000 	C:\Windows\System32\davclnt.dll
+0x6e2a0000 - 0x6e2a8000 	C:\Windows\System32\DAVHLPR.dll
+0x73280000 - 0x7328f000 	C:\Windows\system32\wkscli.dll
+0x73270000 - 0x7327b000 	C:\Windows\system32\cscapi.dll
+0x73160000 - 0x73169000 	C:\Windows\system32\netutils.dll
+0x63550000 - 0x635d9000 	C:\Windows\system32\PortableDeviceApi.dll
+0x751d0000 - 0x751fd000 	C:\Windows\syswow64\WINTRUST.dll
+0x75a80000 - 0x75b9d000 	C:\Windows\syswow64\CRYPT32.dll
+0x76940000 - 0x7694c000 	C:\Windows\syswow64\MSASN1.dll
+0x69320000 - 0x69342000 	C:\Windows\system32\EhStorAPI.dll
+0x6e300000 - 0x6e309000 	C:\Windows\system32\LINKINFO.dll
+
+VM Arguments:
+jvm_args: -Dfile.encoding=UTF-8 
+java_command: dw.ui.Application
+Launcher Type: SUN_STANDARD
+
+Environment Variables:
+PATH=C:/Program Files (x86)/Java/jre6/bin/client;C:/Program Files (x86)/Java/jre6/bin;C:\Program Files\Common Files\Microsoft Shared\Windows Live;C:\Program Files (x86)\Common Files\Microsoft Shared\Windows Live;C:\Program Files (x86)\Java\jre6\bin;C:\Windows\system32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0\;c:\Program Files (x86)\ATI Technologies\ATI.ACE\Core-Static;C:\Program Files\Broadcom\Broadcom 802.11\Driver;c:\Program Files (x86)\Microsoft SQL Server\90\Tools\binn\;C:\Program Files (x86)\MySQL\MySQL Server 5.1\bin;C:\Mingw\bin;C:\Program Files (x86)\Windows Live\Shared
+USERNAME=Mirela
+OS=Windows_NT
+PROCESSOR_IDENTIFIER=AMD64 Family 17 Model 3 Stepping 1, AuthenticAMD
+
+
+
+---------------  S Y S T E M  ---------------
+
+OS: Windows 7 Build 7601 Service Pack 1
+
+CPU:total 2 (2 cores per cpu, 1 threads per core) family 17 model 3 stepping 1, cmov, cx8, fxsr, mmx, sse, sse2, sse3, mmxext, 3dnow, 3dnowext
+
+Memory: 4k page, physical 2881368k(959532k free), swap 5760888k(3000492k free)
+
+vm_info: Java HotSpot(TM) Client VM (19.1-b02) for windows-x86 JRE (1.6.0_24-b07), built on Feb  2 2011 17:44:41 by "java_re" with MS VC++ 7.1 (VS2003)
+
+time: Fri Jun 24 13:54:55 2011
+elapsed time: 1128 seconds
+
